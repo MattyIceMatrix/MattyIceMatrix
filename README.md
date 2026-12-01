@@ -17,7 +17,7 @@ I build in one direction: **AI you can hold accountable.** As agents start touch
 
 ## `$ ls ~/projects`
 
-24 repositories: 7 public, 17 private. Private projects are listed by what they do; their code, methods and results are shared only on request, under NDA where needed.
+30 repositories: 8 public, 22 private. Private projects are listed by what they do; their code, methods and results are shared only on request, under NDA where needed.
 
 ### ⚡ Edge AI
 
@@ -34,6 +34,7 @@ I build in one direction: **AI you can hold accountable.** As agents start touch
 |---|---|---|
 | **[VLC-1](https://github.com/MattyIceMatrix/vlc-1)** ![public](https://img.shields.io/badge/public-2ea043) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22728393.svg)](https://doi.org/10.5281/zenodo.22728393) | Open specification and conformance checker for proving an AI audit log is complete, not just tamper-evident. Free to use, free to score against — [moore-labs.com](https://moore-labs.com). | `Python` `Coq` |
 | **OCTA Observer** ![private](https://img.shields.io/badge/private-30363d) | Formally verified runtime enforcement for AI systems on Linux. Part of OCTA — *Observe, Connect, Transform, Adapt*. | `Coq` `C` `Rust` |
+| **OCTA Voice Key** ![private](https://img.shields.io/badge/private-30363d) | A USB key that governs what an AI agent may do to your machine. You speak an intent; the key classifies it, reads destructive actions back aloud, and mints a single-use approval bound to the exact change shown — then signs a hash-chained record of every decision, including the ones it refused. Deny-by-default, keys never leave the secure element, rules machine-checked in Coq and cross-checked against a `no_std` Rust implementation. Design and simulation complete; hardware not yet built. | `Python` `Rust` `Coq` `RK3576` |
 
 ### 🏭 Compliance software
 
@@ -84,7 +85,7 @@ Tracking and contributing where agent audit evidence is being specified: IETF au
 
 ## `$ cat ~/.contact`
 
-Open to edge AI and generative AI engineering work, remote, based in Germany long-term. Active Secret clearance.
+Open to edge AI and generative AI engineering work, remote, based in Germany long-term. Secret clearance held during service (2016–2024), now expired.
 
 📫 **hello@moore-labs.com** · 🌐 **[moore-labs.com](https://moore-labs.com)** · 💼 **[LinkedIn](https://www.linkedin.com/in/matthew-moore-35b982212/)**
 
