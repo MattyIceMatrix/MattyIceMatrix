@@ -17,7 +17,7 @@ I build in one direction: **AI you can hold accountable.** As agents start touch
 
 ## `$ ls ~/projects`
 
-30 repositories: 8 public, 22 private. Private projects are listed by what they do; their code, methods and results are shared only on request, under NDA where needed.
+31 repositories: 9 public, 22 private. Private projects are listed by what they do; their code, methods and results are shared only on request, under NDA where needed.
 
 ### ⚡ Edge AI
 
@@ -34,8 +34,10 @@ I build in one direction: **AI you can hold accountable.** As agents start touch
 |---|---|---|
 | **[VLC-1](https://github.com/MattyIceMatrix/vlc-1)** ![public](https://img.shields.io/badge/public-2ea043) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22728393.svg)](https://doi.org/10.5281/zenodo.22728393) | Open specification and conformance checker for proving an AI audit log is complete, not just tamper-evident. Free to use, free to score against — [moore-labs.com](https://moore-labs.com). | `Python` `Coq` |
 | **OCTA Observer / Sentinel** ![private](https://img.shields.io/badge/private-30363d) | Formally verified runtime enforcement for AI systems on Linux. Part of OCTA — *Observe, Connect, Transform, Adapt*. The Linux-tier decision function, its evidence journal and the classifier between a raw syscall argument and the proved decision are machine-checked, with harnesses binding each proof to the C that ships in the eBPF object and live-kernel measurement of the residual left at every step. | `Coq` `C` `eBPF` `Rust` |
+| **OCTA Gateway** ![private](https://img.shields.io/badge/private-30363d) | A self-hosted gateway that governs what applications and AI agents may do, deployed inside the customer's own environment: classifies traffic, enforces need-to-know and deny-first policy, gates AI actions and egress, and keeps a tamper-evident record an auditor can check. Payloads never leave; only posture counters do. Policy replicates between gateways as a signed hash chain. | `Rust` |
+| **MooreOS** ![private](https://img.shields.io/badge/private-30363d) | An experimental x86-64 kernel in Rust where privileged actions are decided at a single choke point before they run. Built and boot-tested under QEMU in CI; Merkle-attested logs; a TLS 1.3 client that sends nothing to a server whose certificate chain, host name and dates don't all check out. Research kernel, emulator only. | `Rust` `no_std` `QEMU` |
 | **BULWARK** ![private](https://img.shields.io/badge/private-30363d) | Enforcement, scanning and incident intelligence for AI systems — chokepoints rather than a content filter. Every agent action is judged before it runs and written to a hash-chained ledger, under a policy pack whose rules each trace to a real incident and a regulatory control, with cross-sector correlation and posture escalation above it. | `Python` `Static analysis` |
-| **OCTA Voice Key** ![private](https://img.shields.io/badge/private-30363d) | A USB key that governs what an AI agent may do to your machine. You speak an intent; the key classifies it, reads destructive actions back aloud, and mints a single-use approval bound to the exact change shown — then signs a hash-chained record of every decision, including the ones it refused. Deny-by-default, keys never leave the secure element, rules machine-checked in Coq and cross-checked against a `no_std` Rust implementation. Design and simulation complete; hardware not yet built. | `Python` `Rust` `Coq` `RK3576` |
+| **[OCTA Voice Key](https://github.com/MattyIceMatrix/octa-voice-key)** ![public](https://img.shields.io/badge/public-2ea043) | A USB key that governs what an AI agent may do to your machine. You speak an intent; the key classifies it, reads destructive actions back aloud, and mints a single-use approval bound to the exact change shown — then signs a hash-chained record of every decision, including the ones it refused. Deny-by-default, keys never leave the secure element, rules machine-checked in Coq and cross-checked against a `no_std` Rust implementation. Design and simulation complete (625 tests, 22 machine-checked Coq proofs); **no hardware exists yet**, and every electrical and latency figure is modelled, not measured. | `Python` `Rust` `Coq` `RK3576` |
 
 ### 🏭 Compliance software
 
@@ -61,6 +63,7 @@ I build in one direction: **AI you can hold accountable.** As agents start touch
 
 | Project | What it is |
 |---|---|
+| **Moore Ecosystem** ![private](https://img.shields.io/badge/private-30363d) | A read-only layer over these repositories: it records what each project claims, re-runs the evidence behind each claim, and publishes one verification record, without ever writing into the projects it checks. |
 | **EMBERWATCH** ![private](https://img.shields.io/badge/private-30363d) | A never-ending local training range: DevOps, AI/ML and architecture missions run from VS Code, with XP, ranks and a C++ mastery track aimed at edge work. |
 
 ### 🎓 Coursework projects (Udacity · MS in AI track)
