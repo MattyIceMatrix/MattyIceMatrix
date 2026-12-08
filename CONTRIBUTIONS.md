@@ -1,7 +1,7 @@
 # Open-source contributions
 
 Where my work shows up outside my own repositories, and who has contributed to mine.
-Statuses are as of **6 October 2026** unless a later date is given.
+Statuses are as of **8 December 2026**, read from each issue on GitHub that day, unless a later date is given.
 
 Most of this work comes out of **[VLC-1](https://github.com/MattyIceMatrix/vlc-1)**
 ([DOI 10.5281/zenodo.22728393](https://doi.org/10.5281/zenodo.22728393)), an open
@@ -26,11 +26,11 @@ below has been confirmed by the vendor unless stated.
 | Project | Version | Report | Status |
 |---|---|---|---|
 | Maxim AI **Bifrost** | 2.2.3 | [maximhq/bifrost#7769](https://github.com/maximhq/bifrost/issues/7769) | ✅ **Fixed upstream** in [#7913](https://github.com/maximhq/bifrost/pull/7913), merged 2026-10-04 |
-| **IBM ContextForge** | 1.0.11 | [IBM/mcp-context-forge#7063](https://github.com/IBM/mcp-context-forge/issues/7063) | Reported |
-| **NVIDIA OpenShell** | 0.1.2 | [NVIDIA/OpenShell#3817](https://github.com/NVIDIA/OpenShell/issues/3817) | Reported |
-| **agentgateway** (Linux Foundation) | 1.5.0 | [agentgateway/agentgateway#3710](https://github.com/agentgateway/agentgateway/issues/3710) | Reported |
-| **Docker MCP Gateway** | v0.44.1 | [docker/mcp-gateway#591](https://github.com/docker/mcp-gateway/issues/591) | Reported |
-| **Lasso MCP Gateway** | 1.2.1 | [lasso-security/mcp-gateway#32](https://github.com/lasso-security/mcp-gateway/issues/32) | Reported |
+| **IBM ContextForge** | 1.0.11 | [IBM/mcp-context-forge#7063](https://github.com/IBM/mcp-context-forge/issues/7063) | Open. An outside reviewer proposed a sharper fix model (23 Oct), which I endorsed; no maintainer reply yet |
+| **NVIDIA OpenShell** | 0.1.2 | [NVIDIA/OpenShell#3817](https://github.com/NVIDIA/OpenShell/issues/3817) | Open, awaiting triage. Design refined in the thread with three other contributors, including a clinical-research audit workflow (10 comments) |
+| **agentgateway** (Linux Foundation) | 1.5.0 | [agentgateway/agentgateway#3710](https://github.com/agentgateway/agentgateway/issues/3710) | ✅ **Fixed upstream**: closed as completed 2026-10-26 by a maintainer; [#4079](https://github.com/agentgateway/agentgateway/pull/4079) (distinguish authorization denials in logs) and [#2162](https://github.com/agentgateway/agentgateway/pull/2162) merged 2026-10-21. Rule attribution still open |
+| **Docker MCP Gateway** | v0.44.1 | [docker/mcp-gateway#591](https://github.com/docker/mcp-gateway/issues/591) | Open. Fix PR [#592](https://github.com/docker/mcp-gateway/pull/592) (log refused and secret-blocked tool calls) open, not yet merged |
+| **Lasso MCP Gateway** | 1.2.1 | [lasso-security/mcp-gateway#32](https://github.com/lasso-security/mcp-gateway/issues/32) | Open, no maintainer reply yet |
 
 ### Bifrost: unauthenticated deletion of tool logs ✅ fixed
 - **Found:** with no admin authentication configured, `DELETE /api/mcp-logs`, on
@@ -64,7 +64,12 @@ below has been confirmed by the vendor unless stated.
   hash of the policy in force. Removing all six DENIED lines left a log that
   scored identically.
 
-### agentgateway: a policy refusal looks like a missing tool
+### agentgateway: a policy refusal looks like a missing tool ✅ fixed
+- **Status (8 Dec 2026):** fixed upstream. A maintainer agreed the user-facing
+  error should stay vague and the log should not; [#4079](https://github.com/agentgateway/agentgateway/pull/4079)
+  now distinguishes authorization denials in the logs, and the issue was closed
+  as completed on 26 October. Attributing a denial to the rule that made it is
+  the half still open; a contributor has offered a follow-up PR.
 - **Credit:** every MCP request is logged with method, tool, session and status,
   and the log is held outside the agent.
 - **Found:** a call refused by the `mcpAuthorization` rules is logged identically
