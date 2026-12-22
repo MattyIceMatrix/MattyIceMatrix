@@ -17,7 +17,7 @@ I build in one direction: **AI you can hold accountable.** As agents start touch
 
 ## `$ ls ~/projects`
 
-31 repositories: 9 public, 22 private. Private projects are listed by what they do; their code, methods and results are shared only on request, under NDA where needed.
+32 repositories, not counting forks: 9 public, 23 private. Private projects are listed by what they do; their code, methods and results are shared only on request, under NDA where needed.
 
 ### ⚡ Edge AI
 
@@ -50,7 +50,7 @@ I build in one direction: **AI you can hold accountable.** As agents start touch
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Project Atlas](https://github.com/MattyIceMatrix/project-atlas)** ![public](https://img.shields.io/badge/public-2ea043) | Public catalogue of 50 build-ready project briefs across edge AI, generative AI, AI safety, cyber defence, MLOps and geospatial. Each one sized, phased and gated, so the scope is fixed before any code is written. | `Markdown` `YAML` |
+| **[Project Atlas](https://github.com/MattyIceMatrix/project-atlas)** ![public](https://img.shields.io/badge/public-2ea043) | Public catalogue of 121 build-ready project briefs across 16 tracks, from edge AI, generative AI and AI safety to cyber defence, MLOps and geospatial. Each one sized, phased and gated, so the scope is fixed before any code is written. | `Markdown` `YAML` |
 
 ### 🌐 Live web apps
 
